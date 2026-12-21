@@ -7,10 +7,9 @@ body{
            overflow-x: hidden;
 }
 
-h1, p , i  {
+* {
   caret-color: transparent;
 }
-
 
 
 
